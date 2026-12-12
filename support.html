@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — WifiWiz</title><meta name="description" content="Contact WifiWiz support.">
+  <meta name="theme-color" content="#07152f"><link rel="icon" href="assets/icon.png" type="image/png"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="42" height="42"><span>WifiWiz</span></a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav></header>
+  <main class="legal-page">
+    <section class="page-intro"><p class="eyebrow">Support</p><h1>How can we help?</h1><p>Describe what happened and include your Android version and device model when relevant.</p></section>
+    <section class="support-layout">
+      <form class="support-form" id="support-form" data-endpoint="" novalidate>
+        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        <label>Name <input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" maxlength="200" required></label>
+        <label>Topic <select name="topic" required><option value="">Choose a topic</option><option>Connection tester</option><option>Wi-Fi signal checker</option><option>Heat map creator</option><option>Scanner or channel analyzer</option><option>Privacy request</option><option>Other</option></select></label>
+        <label>Message <textarea name="message" rows="7" maxlength="5000" required></textarea></label>
+        <label class="consent"><input name="consent" type="checkbox" required><span>I agree that the information above may be used to answer my support request. See the <a href="privacy.html#support">Privacy Policy</a>.</span></label>
+        <label class="honeypot" aria-hidden="true">Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label>
+        <button class="button primary" type="submit">Send support request</button>
+        <p class="form-note">Do not include passwords, precise addresses or other sensitive information.</p>
+      </form>
+      <aside class="faq">
+        <h2>Before sending</h2>
+        <h3>Measurements are unavailable</h3><p>Confirm Wi-Fi and Android Location Services are enabled and grant the requested nearby-network permission.</p>
+        <h3>Connection test differs between runs</h3><p>Network load, DNS caching, VPNs and captive portals can change results. Run a second test on the same network.</p>
+        <h3>PDF export does not finish</h3><p>Close the keyboard, retry the export and include the stage shown on screen in your message.</p>
+      </aside>
+    </section>
+  </main>
+  <footer><span>© 2026 Philip Zvar · WifiWiz</span><nav><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></footer>
+  <script src="support.js" defer></script>
+</body>
+</html>
